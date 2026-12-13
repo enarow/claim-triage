@@ -1,5 +1,7 @@
 # Sample input post (fictional)
 
+Prepared by Jalal Othman
+
 This post was written for demonstration only. The page, the news channel, the city, the project, the official, the photo and every figure in it are invented. The city, the channel and the funding body have deliberately fictional names so no excerpt can be mistaken for real news. (In Arabic: مثال افتراضي للتدريب، فالأسماء والأرقام والصورة مختلقة.) The attached image is an invented drawing with no text on it. This notice is not part of the simulated post, and the report treats the image as it would any image that comes with a post.
 
 ---
